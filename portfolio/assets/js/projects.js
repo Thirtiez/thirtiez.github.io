@@ -176,7 +176,7 @@ const PROJECTS = [
       'You are a surgeon, and parasites have taken over the city’s workers. Beating them is not enough: you have to cut the parasite out. And whatever they tear off you, you have to take back.',
       'Combat is tuned to feel expensive rather than heroic, built on stamina, timing and commitment.',
     ],
-    role: 'Gameplay architecture in C++: characters assembled from single-responsibility components, animation-driven hit windows, StateTree enemy AI and a director that decides who attacks. Developed with coding agents, with automated tests that play in the real map and in the packaged build.',
+    role: 'Gameplay architecture in C++, started without AI like the rest of the project: characters assembled from single-responsibility components, animation-driven hit windows and StateTree enemy behavior. Development then continued with coding agents, adding a director that decides who attacks and automated tests that play in the real map and in the packaged build.',
     tech: ['Unreal Engine 5', 'C++', 'StateTree', 'Blender', 'Tripo', 'Cartwheel', 'Claude Code'],
     platforms: ['Windows'],
     tags: ['PC'],
